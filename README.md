@@ -38,6 +38,7 @@ https://personalized-task-manager.netlify.app/
 ## 📁 Project Structure
 
 TaskFlow/
+
 │── index.html  
 │── style.css  
 │── script.js  
